@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&display=swap" rel="stylesheet" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Rowdies:wght@300;400;700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&family=Oleo+Script:wght@400;700&family=Rowdies:wght@300;400;700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+			rel="stylesheet"
+		/>
+		<link href="./output.css" rel="stylesheet" />
+	</head>
+	<body>
+		<nav class="bg-white border-gray-200 dark:bg-gray-900 sticky top-0 shadow-md">
+			<div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+				<div class="flex items-center space-x-3 rtl:space-x-reverse">
+					<span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Parag Goyal</span>
+				</div>
+				<button
+					data-collapse-toggle="navbar-default"
+					type="button"
+					class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+					aria-controls="navbar-default"
+					aria-expanded="false"
+				>
+					<span class="sr-only">Open main menu</span>
+					<svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+						<path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15" />
+					</svg>
+				</button>
+				<div class="hidden w-full md:block md:w-auto" id="navbar-default">
+					<ul
+						class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700"
+					>
+						<li>
+							<a
+								href="#"
+								class="block py-2 px-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-700 md:p-0 dark:text-white md:dark:text-blue-500"
+								aria-current="page"
+								>Home</a
+							>
+						</li>
+						<li>
+							<a
+								href="#"
+								class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+								>About</a
+							>
+						</li>
+						<li>
+							<a
+								href="#"
+								class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+								>Projects</a
+							>
+						</li>
+						<li>
+							<a
+								href="#"
+								class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+								>Education</a
+							>
+						</li>
+						<li>
+							<a
+								href="#"
+								class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+								>Contact</a
+							>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<section class="w-full gradient min-h-screen" style="height: calc(100vh - 62px)">
+			<div class="flex flex-col justify-center items-center md:flex-row md:justify-between max-w-screen-xl mx-auto h-full">
+				<div class="px-4">
+					<div class="text-5xl text-white oleo-script-bold">Hi There,</div>
+					<div class="text-5xl text-white oleo-script-bold">I am Parag Goyal</div>
+					<div class="text-3xl text-white oleo-script-regular">I am into <span id="typewriter" style="color: antiquewhite"></span></div>
+					<button
+						type="button"
+						class="bg-slate-50 my-3 py-3 px-7 rounded-lg font-semibold text-red-950 rowdies-light text-2xl hover:bg-slate-200"
+					>
+						About Me
+					</button>
+					<div class="flex my-3">
+						<a href="https://www.linkedin.com/in/parag776/" target="_blank"
+							><img
+								src="./assets/images/linkedin-logo-without-text.webp"
+								alt="linkedin"
+								style="width: 30px; height: auto; margin-right: 10px"
+						/></a>
+						<a href="https://x.com/paragg1998" target="_blank"
+							><img src="./assets/images/x logo.avif" alt="x" style="width: 30px; height: auto; margin-right: 10px"
+						/></a>
+						<a href="https://github.com/parag776" target="_blank"
+							><img
+								src="./assets/images/github-logo-withoutname.png"
+								alt="github"
+								style="width: 30px; height: auto; margin-right: 10px"
+						/></a>
+						<a href="https://www.codechef.com/users/parag776" target="_blank"
+							><img src="./assets/images/codechef.png" alt="codechef" style="width: 23px; height: auto; margin-right: 10px"
+						/></a>
+						<a href="https://codeforces.com/profile/parag776" target="_blank"
+							><img
+								src="./assets/images/codeforces-logo-without-text.webp"
+								alt="codeforces"
+								style="width: 30px; height: auto; margin-right: 10px"
+						/></a>
+						<a href="https://leetcode.com/u/parag776/" target="_blank"
+							><img src="./assets/images/LeetCode_Logo_1.png" alt="leetcode" style="width: 30px; height: auto; margin-right: 10px"
+						/></a>
+					</div>
+					<div></div>
+				</div>
+				<div></div>
+			</div>
+		</section>
+
+		<section>
+			<div class="text-center my-5 text-5xl rowdies-light">About Me</div>
+			<div class="flex flex-col justify-center md:flex-row md:justify-between items-center my-10 max-w-screen-xl mx-auto">
+				<img src="./assets/images/photo-1.jpeg" alt="photo" class="rounded-full w-72 shadow-2xl my-10" />
+				<div class="rowdies-light mx-10 my-10 max-w-3xl">
+					<div class="text-4xl">Parag Goyal</div>
+					<br />
+					<div class="text-xl">My Journey:</div>
+					<div class="text-lg mukta-medium">
+						I started in non-tech fields with B.Com, chartered accountancy, and law. My true passion was mathematics, but I initially
+						followed a conventional path. After realizing chartered accountancy wasn't for me, I pivoted to actuarial science, which also
+						didn't fully align with my aspirations. Finally, I found my calling in computer science at 23. Now, at 25, I'm deeply
+						passionate about coding. Competing in contests on Codeforces and CodeChef has honed my skills and deepened my love for logic,
+						math, and coding. I usually go by parag776 on all the competitive coding platforms.
+					</div>
+					<br />
+					<div class="text-xl">Achievements:</div>
+					<ul class="list-disc px-5 mukta-medium text-lg">
+						<li>
+							<a href="https://codeforces.com/profile/parag776" class="text-purple-900 underline hover:text-purple-700" target="_blank"
+								>Candidate Master</a
+							>
+							at <b>Codeforces</b> (max rating <b>2035</b>) i.e., India rank of 85.
+						</li>
+						<li>
+							<a href="https://www.codechef.com/users/parag776" class="text-orange-700 underline hover:text-orange-400" target="_blank"
+								>6⋆ at <b>Codechef</b></a
+							>
+							(max rating <b>2339</b>) i.e., India rank of <b>33.</b>
+						</li>
+						<li>
+							Secured <b>India Rank 1</b> in
+							<a href="https://leetcode.com/u/parag776/" class="text-yellow-600 underline hover:text-yellow-700" target="_blank"
+								>Leetcode</a
+							>
+							Weekly contest 403.
+						</li>
+						<li>Secured Global ranks of <b>159, 230, 281</b> respectively in Codeforces’s various Div 2 Challenges</li>
+						<li>Secured Global ranks of <b>1, 9, 13</b> respectively in various Codechef’s Div 1 Challenges.</li>
+						<li>Solved more than <b>2000+</b> problems across platforms.</li>
+					</ul>
+					<br />
+					<div>
+						<span class="text-xl">Profile Links: </span>
+						<span><a href="https://www.linkedin.com/in/parag776/" target="_blank" class="text-blue-600">Linkedin, </a></span>
+						<span><a href="https://x.com/paragg1998" target="_blank" class="text-blue-600">Twitter/X.com, </a></span>
+						<span><a href="https://github.com/parag776" target="_blank" class="text-blue-600">github, </a></span>
+						<span><a href="https://www.codechef.com/users/parag776" target="_blank" class="text-blue-600">CodeChef, </a></span>
+						<span><a href="https://codeforces.com/profile/parag776/" target="_blank" class="text-blue-600">Codeforces, </a></span>
+						<span><a href="https://leetcode.com/u/parag776/" target="_blank" class="text-blue-600">Leetcode</a></span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="m-5">
+			<div class="max-w-screen-2xl m-auto">
+				<div class="text-5xl rowdies-light text-center mb-20">Projects</div>
+				<div class="grid grid-cols-1 gap-16 md:grid-cols-2 lg:grid-cols-3">
+					<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 m-auto">
+						<a href="https://greekhunt.parag776.com/" target="_blank">
+							<img
+								class="rounded-t-lg"
+								src="https://github.com/parag776/option-backtest/blob/main/screenshots/front-view.PNG?raw=true"
+								alt=""
+							/>
+						</a>
+						<div class="p-5">
+							<a href="https://greekhunt.parag776.com/" target="_blank" class="text-center">
+								<h5 class="text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white">Greek Hunt</h5>
+								<h3 class="mb-2 text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white">Option Backtesting Platform</h3>
+							</a>
+							<p class="mb-3 mukta-medium text-gray-700 dark:text-gray-400">
+								The project backtests intraday option strategies with a frontend, backend, and Black-Scholes-based data service.
+							</p>
+							<div class="flex justify-around mukta-bold">
+								<a
+									href="https://greekhunt.parag776.com/"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Live Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+								<a
+									href="https://github.com/parag776/option-backtest"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Github Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 m-auto">
+						<a href="https://www.coinbook.parag776.com/" target="_blank">
+							<img class="rounded-t-lg p-2" src="./assets/images/coinbook_app_img.png" alt="" />
+						</a>
+						<div class="p-5">
+							<a href="https://www.coinbook.parag776.com/" target="_blank" class="text-center">
+								<h5 class="text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white mb-2">perpetual trading exchange.</h5>
+							</a>
+							<p class="mb-3 mukta-medium text-gray-700 dark:text-gray-400">
+								A multi-user, multi-asset perpetual trading platform featuring authentication, order management, real-time charting,
+								position tracking, and a robust matching engine.
+							</p>
+							<div class="flex justify-around mukta-bold">
+								<a
+									href="https://www.coinbook.parag776.com/"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Live Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+								<a
+									href="https://github.com/parag776/perp-trading-platform"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Github Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 m-auto">
+						<a href="https://www.chart.parag776.com/" target="_blank">
+							<img class="rounded-t-lg" src="./assets/gif/chart.gif" alt="" />
+						</a>
+						<div class="p-5">
+							<a href="https://www.chart.parag776.com/" target="_blank" class="text-center">
+								<h5 class="text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white mb-2">
+									Stock Market Candlestick Chart
+								</h5>
+							</a>
+							<p class="mb-3 mukta-medium text-gray-700 dark:text-gray-400">
+								An interactive candlestick chart for visualizing stock data with custom inputs, efficient algorithms, and various
+								analysis features.
+							</p>
+							<div class="flex justify-around mukta-bold">
+								<a
+									href="https://www.chart.parag776.com/"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Live Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+								<a
+									href="https://github.com/parag776/Stock-Market-Candlestick-Visualizer"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Github Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 m-auto">
+						<a href="https://www.tower-of-hanoi.parag776.com/" target="_blank">
+							<img class="rounded-t-lg" src="./assets/gif/tower-of-hanoi.gif" alt="" />
+						</a>
+						<div class="p-5">
+							<a href="https://www.tower-of-hanoi.parag776.com/" target="_blank" class="text-center">
+								<h5 class="text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white mb-2">Tower Of Hanoi Animation</h5>
+							</a>
+							<p class="mb-3 mukta-medium text-gray-700 dark:text-gray-400">
+								A customizable Tower of Hanoi visualization tool with adjustable pegs, disks, speed, and step-by-step controls.
+							</p>
+							<div class="flex justify-around mukta-bold">
+								<a
+									href="https://www.tower-of-hanoi.parag776.com/"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Live Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+								<a
+									href="https://github.com/parag776/tower-of-hanoi-visualization"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Github Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 m-auto">
+						<a href="https://www.sortviz.parag776.com/" target="_blank">
+							<img class="rounded-t-lg" src="./assets/gif/sortviz.gif" alt="" />
+						</a>
+						<div class="p-5">
+							<a href="https://www.sortviz.parag776.com/" target="_blank" class="text-center">
+								<h5 class="text-2xl rowdies-light tracking-tight text-gray-900 dark:text-white mb-2">Sorting Visualization</h5>
+							</a>
+							<p class="mb-3 mukta-medium text-gray-700 dark:text-gray-400">
+								A sorting visualization tool that displays various algorithms in real-time with adjustable speed and randomized data
+								input.
+							</p>
+							<div class="flex justify-around mukta-bold">
+								<a
+									href="https://www.sortviz.parag776.com/"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Live Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+								<a
+									href="https://github.com/parag776/Sorting-Visualization"
+									target="_blank"
+									class="inline-flex items-center px-3 py-2 text-sm text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+								>
+									Github Link
+									<svg
+										class="rtl:rotate-180 w-3.5 h-3.5 ms-2"
+										aria-hidden="true"
+										xmlns="http://www.w3.org/2000/svg"
+										fill="none"
+										viewBox="0 0 14 10"
+									>
+										<path
+											stroke="currentColor"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											stroke-width="2"
+											d="M1 5h12m0 0L9 1m4 4L9 9"
+										/>
+									</svg>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section></section>
+
+		<script src="./app.js"></script>
+	</body>
+</html>

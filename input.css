@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.gradient {
+	background: linear-gradient(-45deg, #ee7752, #400b63, #095c7a, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+
+.oleo-script-regular {
+	font-family: "Oleo Script", system-ui;
+	font-weight: 400;
+	font-style: normal;
+  }
+  
+  .oleo-script-bold {
+	font-family: "Oleo Script", system-ui;
+	font-weight: 700;
+	font-style: normal;
+  }
+
+.font-tnr{
+	font-family: "Times New Roman", Times, serif;
+}
+
+.rowdies-light {
+	font-family: "Rowdies", sans-serif;
+	font-weight: 300;
+	font-style: normal;
+  }
+  
+  .rowdies-regular {
+	font-family: "Rowdies", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+  }
+  
+  .rowdies-bold {
+	font-family: "Rowdies", sans-serif;
+	font-weight: 700;
+	font-style: normal;
+  }
+
+  .mukta-extralight {
+	font-family: "Mukta", sans-serif;
+	font-weight: 200;
+	font-style: normal;
+  }
+  
+  .mukta-light {
+	font-family: "Mukta", sans-serif;
+	font-weight: 300;
+	font-style: normal;
+  }
+  
+  .mukta-regular {
+	font-family: "Mukta", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+  }
+  
+  .mukta-medium {
+	font-family: "Mukta", sans-serif;
+	font-weight: 500;
+	font-style: normal;
+  }
+  
+  .mukta-semibold {
+	font-family: "Mukta", sans-serif;
+	font-weight: 600;
+	font-style: normal;
+  }
+  
+  .mukta-bold {
+	font-family: "Mukta", sans-serif;
+	font-weight: 700;
+	font-style: normal;
+  }
+  
+  .mukta-extrabold {
+	font-family: "Mukta", sans-serif;
+	font-weight: 800;
+	font-style: normal;
+  }
+  
+.img-width{
+	height: auto;
+	width: 50px;
+}
